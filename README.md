@@ -8,6 +8,3 @@ The SDE Sheet contains very handily crafted and picked top coding interview ques
   2. In-depth video solutions covering brute, better, and optimal solutions.
   3. Well-structured articles/notes for quick revision.
   4. C++ code.
-  5. Company Tags associated with each program.
-  6. Notes section to save your notes for quick revision.
-  7. Used by over 2M+ people worldwide in the last 2 years.
